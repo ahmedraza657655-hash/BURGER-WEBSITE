@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crave Bites | Fast Food</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+        🍟 Fresh, hot & delicious — made just for you!
+        | Open Daily: 11 AM – 11 PM
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <div class="nav">
+
+            <a href="#home" class="logo">CRAVE<span>BITES.</span></a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#menu" class="btn">Order Now 🛒</a>
+
+        </div>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">Big flavour. Happy moments.</div>
+
+            <h1>Good Food.<br><span>Good Mood.</span></h1>
+
+            <p>
+                Craving something delicious? From juicy burgers to crispy
+                fries and cheesy pizza, your favourites are only a bite away.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu →</a>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+
+        <div class="container">
+
+            <div class="section-head">
+                <div class="eyebrow">What are you craving?</div>
+                <h2>Explore Our Categories</h2>
+                <p>Something tasty for every appetite.</p>
+            </div>
+
+            <div class="categories">
+
+                <div class="category">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Burger">
+                    <h3>Burgers</h3>
+                    <p>Juicy & satisfying</p>
+                </div>
+
+                <div class="category">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Pizza">
+                    <h3>Pizza</h3>
+                    <p>Cheesy goodness</p>
+                </div>
+
+                <div class="category">
+                    <img src="https://images.unsplash.com/photo-1573080491377-4f3c0b6e7b2a?auto=format&fit=crop&w=700&q=80" alt="Fries">
+                    <h3>Fries</h3>
+                    <p>Golden & crispy</p>
+                </div>
+
+                <div class="category">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="Drinks">
+                    <h3>Drinks</h3>
+                    <p>Cool & refreshing</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu-section" id="menu">
+
+        <div class="container">
+
+            <div class="section-head">
+                <div class="eyebrow">Made with love</div>
+                <h2>Our Popular Menu</h2>
+                <p>Fresh favourites, full of flavour.</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- Burger -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Cheeseburger">
+
+                    <div class="food-info">
+                        <h3>Classic Cheeseburger</h3>
+
+                        <p>
+                            Grilled patty, melted cheese, lettuce and signature sauce.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 650</span>
+                            <button class="add-btn" onclick="addToCart('Classic Cheeseburger')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pizza -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Pizza">
+
+                    <div class="food-info">
+                        <h3>Loaded Cheese Pizza</h3>
+
+                        <p>
+                            Cheesy pizza topped with fresh herbs and delicious flavour.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 1,250</span>
+                            <button class="add-btn" onclick="addToCart('Loaded Cheese Pizza')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Fries -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1573080491377-4f3c0b6e7b2a?auto=format&fit=crop&w=900&q=85" alt="French Fries">
+
+                    <div class="food-info">
+                        <h3>Crispy French Fries</h3>
+
+                        <p>
+                            Golden potato fries with a pinch of seasoning.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 350</span>
+                            <button class="add-btn" onclick="addToCart('Crispy French Fries')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Sandwich -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=85" alt="Chicken Sandwich">
+
+                    <div class="food-info">
+                        <h3>Crunchy Chicken Sandwich</h3>
+
+                        <p>
+                            Crispy chicken, fresh vegetables and creamy sauce.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-btn" onclick="addToCart('Crunchy Chicken Sandwich')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Wings -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Chicken Wings">
+
+                    <div class="food-info">
+                        <h3>Spicy Chicken Wings</h3>
+
+                        <p>
+                            Flavour-packed wings with our special spicy glaze.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-btn" onclick="addToCart('Spicy Chicken Wings')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Shake -->
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=85" alt="Chocolate Shake">
+
+                    <div class="food-info">
+                        <h3>Chocolate Shake</h3>
+
+                        <p>
+                            Rich, creamy and chilled chocolate treat.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price">Rs. 400</span>
+                            <button class="add-btn" onclick="addToCart('Chocolate Shake')">+ Add</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Special Offer -->
+    <section class="section">
+
+        <div class="container">
+
+            <div class="offer">
+
+                <div class="offer-content">
+
+                    <div class="eyebrow">Limited-time combo</div>
+
+                    <h2>Make It A Meal!</h2>
+
+                    <p>
+                        Get a burger, crispy fries and a refreshing drink together.
+                        A perfect combo for your cravings and your friends.
+                    </p>
+
+                    <a href="#menu" class="btn">See Menu →</a>
+
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85" alt="Burger Combo">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+
+        <div class="container about-grid">
+
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Restaurant">
+
+            <div class="about-text">
+
+                <div class="eyebrow">A little about us</div>
+
+                <h2>Serving Happiness, One Bite at a Time</h2>
+
+                <p>
+                    At Crave Bites, we believe good food brings people together.
+                    We serve delicious fast food made with fresh ingredients,
+                    bold flavours and lots of care.
+                </p>
+
+                <p>
+                    Whether you're enjoying a quick lunch, sharing a meal with
+                    friends or treating yourself after a busy day, we're here
+                    to make every bite memorable.
+                </p>
+
+                <div class="features">
+                    <span class="feature">🍅 Fresh Ingredients</span>
+                    <span class="feature">⚡ Quick Service</span>
+                    <span class="feature">❤️ Made With Care</span>
+                </div>
+
+                <a href="#contact" class="btn">Visit Us</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+
+        <div class="container">
+
+            <div class="eyebrow">Come hungry!</div>
+
+            <h2>Let's Make Your Day Delicious</h2>
+
+            <p>
+                Have a question or want to place an order?<br>
+                Visit us or get in touch.
+            </p>
+
+            <a href="mailto:hello@cravebites.com" class="btn">Contact Us</a>
+
+            <p class="contact-details">
+                📍 123 Food Street, Your City |
+                ☎ 0300-1234567
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <strong>CRAVE BITES.</strong>
+        © 2026 All rights reserved. Made for food lovers 🍔
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
